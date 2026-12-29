@@ -53,7 +53,7 @@ Cutaways stay visual only for them.
 ### New in 1.5.0
 
 Section editing and cutaways on dedicated servers. A server running the
-**Sections** companion from MagnetarHub carries out cut, copy, delete and section
+**Sections** companion from Magnetar Hub carries out cut, copy, delete and section
 blueprints for its players, and restores block references when they paste.
 Blocks a player hides with cutaways or auto-hide lose collision for that
 player's character only; everyone else still sees and bumps into them. Admins
@@ -422,8 +422,8 @@ keep their values.
 
 ## Dedicated servers
 
-Install the **Sections** server plugin from MagnetarHub in Magnetar. Players
-also need the Sections client plugin from PluginHub. The client says hello to
+Install the **Sections** server plugin from Magnetar Hub in Magnetar. Players
+also need the Sections client plugin from Pulsar Hub. The client says hello to
 the server when it joins; without an answer it keeps working as before.
 
 With the companion:
@@ -479,7 +479,7 @@ plugin into Pulsar's `Local` folder only if `Pulsar` is set in `Directory.Build.
 or passed as `-p:Pulsar=...`. If the build cannot find the game or the dedicated server, run `setup.py` to write
 their folders into `Directory.Build.props.user`.
 
-The server companion is `ServerPlugin`, with `SectionsServer.xml` as its MagnetarHub
+The server companion is `ServerPlugin`, with `SectionsServer.xml` as its Magnetar Hub
 manifest. Code both plugins compile is in `Shared`. Building `ServerPlugin` needs the
 dedicated server (`Dedicated64`) and Magnetar's `PluginSdk.dll` (`Magnetar`); it deploys
 into Magnetar's `Local` folder only if `MagnetarData` is set. For testing, load it
