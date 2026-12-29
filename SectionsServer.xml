@@ -10,7 +10,7 @@
     <Description>
         Section editing and cutaways for the players of a dedicated server.
 
-        Players need the Sections client plugin from PluginHub. With this
+        Players need the Sections client plugin from Pulsar Hub. With this
         companion they can copy, cut, delete and blueprint grid sections on the
         server, and blocks they hide with cutaways or auto-hide lose collision
         for their own character only. Other players keep seeing and bumping
